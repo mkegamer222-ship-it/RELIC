@@ -1,0 +1,25 @@
+{
+  "resource_pack_name": "reliquias_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "cajado_warden": {"textures": "textures/items/cajado_warden"},
+    "bastao_solar": {"textures": "textures/items/bastao_solar"},
+    "frasco_abissal": {"textures": "textures/items/frasco_abissal"},
+    "cajado_da_repulsao": {"textures": "textures/items/cajado_da_repulsao"},
+    "perola_do_vazio": {"textures": "textures/items/perola_do_vazio"},
+    "concha_do_intercambio": {"textures": "textures/items/concha_do_intercambio"},
+    "coracao_de_ametista": {"textures": "textures/items/coracao_de_ametista"},
+    "bastao_do_vortice": {"textures": "textures/items/bastao_do_vortice"},
+    "the_world": {"textures": "textures/items/the_world"},
+    "abobora_do_pesadelo": {"textures": "textures/items/abobora_do_pesadelo"},
+    "totem_do_coracao_vital": {"textures": "textures/items/totem_do_coracao_vital"},
+    "ancora_do_tita": {"textures": "textures/items/ancora_do_tita"},
+    "brasa_eterna": {"textures": "textures/items/brasa_eterna"},
+    "reacao_total": {"textures": "textures/items/reacao_total"},
+    "casco_cacador": {"textures": "textures/items/casco_cacador"},
+    "peitoral_cacador": {"textures": "textures/items/peitoral_cacador"},
+    "perneiras_cacador": {"textures": "textures/items/perneiras_cacador"},
+    "botas_cacador": {"textures": "textures/items/botas_cacador"},
+    "cajado_raios": {"textures": "textures/items/cajado_raios"}
+  }
+}

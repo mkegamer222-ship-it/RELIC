@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:cajado_da_repulsao",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.miscItems"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cajado_da_repulsao",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:foil": true,
+      "minecraft:lore": [
+        "§7Uso: acerte uma entidade com o cajado.",
+        "§7Efeito: lança o alvo para longe.",
+        "§7Alcance: contato.",
+        "§7Duração: instantânea.",
+        "§7Recarga: 0,4 segundos por hit.",
+        "§4Custo: Lentidão por 8 segundos."
+      ],
+      "minecraft:display_name": {
+        "value": "§aCajado da Repulsão"
+      }
+    }
+  }
+}

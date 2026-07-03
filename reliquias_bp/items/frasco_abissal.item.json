@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:frasco_abissal",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.potion"
+      }
+    },
+    "components": {
+      "minecraft:icon": "frasco_abissal",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:foil": true,
+      "minecraft:lore": [
+        "§7Uso: agache com o item na mão.",
+        "§7Efeito: cria bafo do dragão no chão.",
+        "§7Alcance: até 8 blocos à frente.",
+        "§7Duração: 5 segundos aproximados.",
+        "§7Recarga: 5 segundos.",
+        "§4Custo: Lentidão por 8 segundos."
+      ],
+      "minecraft:display_name": {
+        "value": "§5Frasco Abissal"
+      }
+    }
+  }
+}

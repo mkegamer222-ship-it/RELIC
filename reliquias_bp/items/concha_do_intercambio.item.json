@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:concha_do_intercambio",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.nautilusShell"
+      }
+    },
+    "components": {
+      "minecraft:icon": "concha_do_intercambio",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:foil": true,
+      "minecraft:lore": [
+        "§7Uso: agache com o item na mão.",
+        "§7Efeito: troca de lugar com o alvo mais próximo.",
+        "§7Alcance: 50 blocos.",
+        "§7Duração: instantânea.",
+        "§7Recarga: 3 segundos."
+      ],
+      "minecraft:display_name": {
+        "value": "§3Concha da Troca Astral"
+      }
+    }
+  }
+}

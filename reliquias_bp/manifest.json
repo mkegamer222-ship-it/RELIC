@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "kdss reliquias BP v4.0.0",
+    "description": "addon de reliquias desenvolvido por kdss | discord: kdss0308 | tiktok: kdss.k | instagram: kdss.rz",
+    "uuid": "5f7d4b32-6d6c-4e2e-9d0b-3b0c4c8f1001",
+    "version": [4, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "3ac0dd18-f463-46f0-8f85-c8ee7ddf1002",
+      "version": [4, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "a5ee4f12-86b4-47f1-9d7c-81d54d531003",
+      "version": [4, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7f4a8d7f-5f08-4ae0-9d31-8b1f51f22001",
+      "version": [4, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.13.0"
+    }
+  ],
+  "capabilities": ["script_eval"],
+  "metadata": {
+    "authors": ["kdss"]
+  }
+}

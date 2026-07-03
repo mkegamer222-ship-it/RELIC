@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:perneiras_cacador",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.leggings"
+      }
+    },
+    "components": {
+      "minecraft:icon": "perneiras_cacador",
+      "minecraft:display_name": {
+        "value": "§6Perneiras do Caçador"
+      },
+      "minecraft:lore": [
+        "§7Armadura do Caçador — Couro Rasgado",
+        "§7Peça: perneiras.",
+        "§7Conjunto completo: Velocidade II + Força II.",
+        "§4Trade-off: proteção muito baixa."
+      ],
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.legs",
+        "protection": 1
+      }
+    }
+  }
+}

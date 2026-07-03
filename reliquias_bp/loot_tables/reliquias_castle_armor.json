@@ -1,0 +1,26 @@
+{
+  "pools": [
+    {
+      "rolls": {"min": 3, "max": 5},
+      "entries": [
+        {"type": "item", "name": "minecraft:diamond_helmet", "weight": 12},
+        {"type": "item", "name": "minecraft:diamond_chestplate", "weight": 10},
+        {"type": "item", "name": "minecraft:diamond_leggings", "weight": 10},
+        {"type": "item", "name": "minecraft:diamond_boots", "weight": 12},
+        {"type": "item", "name": "minecraft:iron_helmet", "weight": 18},
+        {"type": "item", "name": "minecraft:iron_chestplate", "weight": 15},
+        {"type": "item", "name": "minecraft:iron_leggings", "weight": 15},
+        {"type": "item", "name": "minecraft:iron_boots", "weight": 18},
+        {"type": "item", "name": "minecraft:golden_helmet", "weight": 8},
+        {"type": "item", "name": "minecraft:golden_chestplate", "weight": 6},
+        {"type": "item", "name": "minecraft:golden_leggings", "weight": 6},
+        {"type": "item", "name": "minecraft:golden_boots", "weight": 8},
+        {"type": "item", "name": "minecraft:netherite_helmet", "weight": 2},
+        {"type": "item", "name": "minecraft:netherite_chestplate", "weight": 1},
+        {"type": "item", "name": "minecraft:netherite_leggings", "weight": 1},
+        {"type": "item", "name": "minecraft:netherite_boots", "weight": 2},
+        {"type": "item", "name": "minecraft:shield", "weight": 10}
+      ]
+    }
+  ]
+}

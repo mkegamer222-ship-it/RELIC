@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:feature": {
+    "description": {
+      "identifier": "reliquias:castle_small_feature"
+    },
+    "structure_name": "castle_small",
+    "adjustment_radius": 8,
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {},
+      "block_intersection": {
+        "block_allowlist": [
+          "minecraft:air",
+          "minecraft:grass",
+          "minecraft:dirt",
+          "minecraft:stone",
+          "minecraft:water",
+          "minecraft:sand",
+          "minecraft:gravel",
+          "minecraft:snow_layer"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "kdss reliquias RP v4.0.0",
+    "description": "addon de reliquias desenvolvido por kdss | discord: kdss0308 | tiktok: kdss.k | instagram: kdss.rz",
+    "uuid": "7f4a8d7f-5f08-4ae0-9d31-8b1f51f22001",
+    "version": [4, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1de03c17-67fc-4737-94f2-b9aa13dd2002",
+      "version": [4, 0, 0]
+    }
+  ]
+}

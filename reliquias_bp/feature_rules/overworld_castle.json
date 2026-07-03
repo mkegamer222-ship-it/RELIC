@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "reliquias:overworld_castle_rule",
+      "places_feature": "reliquias:castle_small_feature"
+    },
+    "conditions": {
+      "placement_pass": "first_pass",
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {"test": "has_biome_tag", "operator": "==", "value": "overworld"},
+            {"test": "has_biome_tag", "operator": "==", "value": "beach"}
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 1,
+      "scatter_chance": 8.0,
+      "x": {
+        "distribution": "uniform",
+        "extent": [0, 16]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [0, 16]
+      },
+      "y": -1
+    }
+  }
+}

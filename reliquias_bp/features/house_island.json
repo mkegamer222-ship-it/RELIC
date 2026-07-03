@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:feature": {
+    "description": {
+      "identifier": "reliquias:house_island_feature"
+    },
+    "structure_name": "house_island",
+    "adjustment_radius": 6,
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {},
+      "block_intersection": {
+        "block_allowlist": [
+          "minecraft:air",
+          "minecraft:grass",
+          "minecraft:dirt",
+          "minecraft:stone",
+          "minecraft:water",
+          "minecraft:sand",
+          "minecraft:gravel"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:abobora_do_pesadelo",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.miscFood"
+      }
+    },
+    "components": {
+      "minecraft:icon": "abobora_do_pesadelo",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:foil": true,
+      "minecraft:lore": [
+        "§7Uso: agache com o item na mão.",
+        "§7Efeito: causa cegueira em área.",
+        "§7Alcance: 30 blocos.",
+        "§7Duração: 6 segundos.",
+        "§7Recarga: 15 segundos.",
+        "§4Custo: Fraqueza por 12 segundos."
+      ],
+      "minecraft:display_name": {
+        "value": "§6Abóbora do Pesadelo"
+      }
+    }
+  }
+}

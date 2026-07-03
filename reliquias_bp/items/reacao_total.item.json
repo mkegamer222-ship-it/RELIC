@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:reacao_total",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.miscItems"
+      }
+    },
+    "components": {
+      "minecraft:icon": "reacao_total",
+      "minecraft:display_name": {
+        "value": "§bReação Total"
+      },
+      "minecraft:lore": [
+        "§7Uso: deixe no inventário.",
+        "§7Efeito: devolve metade do dano recebido ao atacante.",
+        "§7Funciona contra qualquer fonte de dano.",
+        "§7Recarga: 3 segundos entre reflexões.",
+        "§4Custo: Fraqueza por 6 segundos ao refletir."
+      ],
+      "minecraft:max_stack_size": 1,
+      "minecraft:foil": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "reliquias:overworld_house_rule",
+      "places_feature": "reliquias:house_island_feature"
+    },
+    "conditions": {
+      "placement_pass": "first_pass",
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {"test": "has_biome_tag", "operator": "==", "value": "overworld"},
+            {"test": "has_biome_tag", "operator": "==", "value": "beach"},
+            {"test": "has_biome_tag", "operator": "==", "value": "ocean"}
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 1,
+      "scatter_chance": 15.0,
+      "x": {
+        "distribution": "uniform",
+        "extent": [0, 16]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [0, 16]
+      },
+      "y": -1
+    }
+  }
+}

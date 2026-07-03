@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:totem_do_coracao_vital",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.miscItems"
+      }
+    },
+    "components": {
+      "minecraft:icon": "totem_do_coracao_vital",
+      "minecraft:max_stack_size": 1,
+      "minecraft:foil": true,
+      "minecraft:lore": [
+        "§7Uso: deixe no inventário.",
+        "§7Efeito: Regeneração II e vida extra.",
+        "§7Alcance: próprio usuário.",
+        "§7Duração: enquanto estiver no inventário.",
+        "§7Recarga: sem recarga."
+      ],
+      "minecraft:display_name": {
+        "value": "§cTotem do Coração Vital"
+      }
+    }
+  }
+}

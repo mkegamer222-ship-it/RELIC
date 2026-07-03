@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:escudo_encantado",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.miscItems"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cajado_warden",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:foil": true,
+      "minecraft:lore": [
+        "§7Uso: agache com o item na mão.",
+        "§7Efeito: dispara uma onda sônica.",
+        "§7Alcance: 8 blocos.",
+        "§7Duração: instantânea.",
+        "§7Recarga: 3 segundos.",
+        "§4Custo: Náusea e Lentidão por 6 segundos."
+      ],
+      "minecraft:display_name": {
+        "value": "§bCajado de Warden"
+      }
+    }
+  }
+}

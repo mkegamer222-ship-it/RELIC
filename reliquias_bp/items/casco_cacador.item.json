@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "reliquias:casco_cacador",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.helmet"
+      }
+    },
+    "components": {
+      "minecraft:icon": "casco_cacador",
+      "minecraft:display_name": {
+        "value": "§6Casco do Caçador"
+      },
+      "minecraft:lore": [
+        "§7Armadura do Caçador — Couro Rasgado",
+        "§7Peça: capacete.",
+        "§7Conjunto completo: Velocidade II + Força II.",
+        "§4Trade-off: proteção muito baixa."
+      ],
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.head",
+        "protection": 1
+      }
+    }
+  }
+}
